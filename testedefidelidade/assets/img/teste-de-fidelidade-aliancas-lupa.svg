@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" width="560" height="520">
+<defs>
+<linearGradient id="s" gradientUnits="userSpaceOnUse" x1="103" y1="143" x2="327" y2="367"><stop stop-color="#f3c3b4"/><stop offset=".5" stop-color="#b9735f"/><stop offset="1" stop-color="#e5a997"/></linearGradient>
+<linearGradient id="r" gradientUnits="userSpaceOnUse" x1="233" y1="143" x2="457" y2="367"><stop stop-color="#e86d93"/><stop offset=".55" stop-color="#9c1c46"/><stop offset="1" stop-color="#d03c69"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#f48fac" stop-opacity=".45"/><stop offset="1" stop-color="#f48fac" stop-opacity="0"/></radialGradient>
+<clipPath id="lens"><circle cx="302" cy="325" r="82"/></clipPath>
+</defs>
+<style>.o{transform-origin:280px 255px;animation:g 60s linear infinite}.l{animation:f 7s ease-in-out infinite}@keyframes g{to{transform:rotate(360deg)}}@keyframes f{50%{transform:translate(-10px,-8px)}}@media(prefers-reduced-motion:reduce){.o,.l{animation:none}}</style>
+<circle cx="280" cy="255" r="255" fill="url(#halo)"/>
+<g class="o" fill="none" stroke="#9c1c46"><circle cx="280" cy="255" r="210" stroke-opacity=".14" stroke-dasharray="2 10"/><circle cx="280" cy="255" r="244" stroke-opacity=".07"/><circle cx="490" cy="255" r="5" fill="#b4234f" stroke="none"/><circle cx="132" cy="106" r="3" fill="#b9735f" stroke="none"/></g>
+<g transform="rotate(0 215 255)"><circle cx="215" cy="255" r="112" fill="none" stroke="url(#s)" stroke-width="22"/><circle cx="215" cy="255" r="119" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.500"/></g><g transform="rotate(0 345 255)"><circle cx="345" cy="255" r="112" fill="none" stroke="url(#r)" stroke-width="22"/><circle cx="345" cy="255" r="119" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.500"/></g><path d="M 253.3 149.8 A 112 112 0 0 1 303.3 186" fill="none" stroke="url(#s)" stroke-width="22"/>
+<g class="l">
+<path d="M362 387 L428 456" stroke="#4a1f2c" stroke-width="30" stroke-linecap="round"/>
+<path d="M380 406 L426 454" stroke="#b4234f" stroke-width="18" stroke-linecap="round"/>
+<g clip-path="url(#lens)"><circle cx="302" cy="325" r="82" fill="#fffafb"/><g transform="translate(302 325) scale(1.35) translate(-302 -325)"><g transform="rotate(0 215 255)"><circle cx="215" cy="255" r="112" fill="none" stroke="url(#s)" stroke-width="22"/><circle cx="215" cy="255" r="119" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.500"/></g><g transform="rotate(0 345 255)"><circle cx="345" cy="255" r="112" fill="none" stroke="url(#r)" stroke-width="22"/><circle cx="345" cy="255" r="119" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.500"/></g><path d="M 253.3 149.8 A 112 112 0 0 1 303.3 186" fill="none" stroke="url(#s)" stroke-width="22"/></g><path d="M240 305 A66 66 0 0 1 290 263" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="6" stroke-linecap="round"/></g>
+<circle cx="302" cy="325" r="87" fill="none" stroke="url(#s)" stroke-width="10"/>
+</g>
+</svg>

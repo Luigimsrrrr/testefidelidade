@@ -1,0 +1,50 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/politica-de-privacidade.html",
+      "destination": "/politica-de-privacidade/",
+      "statusCode": 301
+    },
+    {
+      "source": "/termos-de-uso.html",
+      "destination": "/termos-de-uso/",
+      "statusCode": 301
+    },
+    {
+      "source": "/teste-de-fidelidade",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/teste-de-fidelidade-para-namorado",
+      "destination": "/teste-de-fidelidade-namorado-namorada/",
+      "statusCode": 301
+    },
+    {
+      "source": "/teste-de-fidelidade-para-namorada",
+      "destination": "/teste-de-fidelidade-namorado-namorada/",
+      "statusCode": 301
+    },
+    {
+      "source": "/teste-de-fidelidade-para-marido",
+      "destination": "/teste-de-fidelidade-marido-esposa/",
+      "statusCode": 301
+    },
+    {
+      "source": "/teste-de-fidelidade-para-esposa",
+      "destination": "/teste-de-fidelidade-marido-esposa/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/como-funciona-teste-de-fidelidade",
+      "destination": "/como-funciona-teste-de-fidelidade/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/perguntas-frequentes",
+      "destination": "/perguntas-frequentes/",
+      "statusCode": 301
+    }
+  ]
+}
